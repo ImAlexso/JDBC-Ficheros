@@ -1,0 +1,20 @@
+id;titulo;plataforma;genero;anio;desarrollador;editor;edicionEspecial;estado;valorEstimado;notas
+1;The Legend of Zelda: Ocarina of Time;Nintendo 64;Aventura;1998;Nintendo;Nintendo;false;Completo;120.0;Cartucho en buen estado
+2;Metal Gear Solid;PlayStation;Acción;1998;Konami;Konami;false;Completo;80.0;
+3;Final Fantasy VII;PlayStation;RPG;1997;Square;Sony;true;Caja dañada;150.0;Primera edición
+4;Halo Combat Evolved;Xbox;Shooter;2001;Bungie;Microsoft;false;Usado;40.0;
+5;Super Mario World;Super Nintendo;Plataformas;1990;Nintendo;Nintendo;false;Cartucho suelto;60.0;
+6;Resident Evil 2;PlayStation;Survival Horror;1998;Capcom;Capcom;false;Completo;90.0;
+7;Dark Souls;PlayStation 3;RPG;2011;FromSoftware;Namco;true;Steelbook;70.0;Edición limitada
+8;The Witcher 3;PlayStation 4;RPG;2015;CD Projekt;CD Projekt;false;Completo;35.0;
+9;Red Dead Redemption 2;PlayStation 4;Acción;2018;Rockstar;Rockstar;false;Completo;45.0;
+10;God of War;PlayStation 4;Acción;2018;Santa Monica Studio;Sony;false;Completo;30.0;
+11;Elden Ring;PlayStation 5;RPG;2022;FromSoftware;Bandai Namco;false;Nuevo;55.0;
+12;Gran Turismo 2;PlayStation;Carreras;1999;Polyphony Digital;Sony;false;Completo;25.0;
+13;Mass Effect 2;Xbox 360;RPG;2010;BioWare;EA;false;Completo;20.0;
+14;Silent Hill 2;PlayStation 2;Survival Horror;2001;Konami;Konami;false;Completo;200.0;Muy cotizado
+18;Bloodborne;PlayStation 4;RPG;2015;FromSoftware;Sony;false;Completo;25.0;
+19;Skyrim;Xbox 360;RPG;2011;Bethesda;Bethesda;false;Completo;18.0;
+20;Cyberpunk 2077;PlayStation 5;RPG;2020;CD Projekt;CD Projekt;false;Completo;30.0;
+21;Hollow Knight;Nintendo Switch;Metroidvania;2017;Team Cherry;Team Cherry;false;Digital;15.0;
+22;Cuphead;Nintendo Switch;Plataformas;2017;Studio MDHR;Studio MDHR;false;Digital;20.0;

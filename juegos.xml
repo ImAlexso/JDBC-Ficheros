@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<juegos>
+  <juego>
+    <id>1</id>
+    <titulo>The Legend of Zelda: Ocarina of Time</titulo>
+    <plataforma>Nintendo 64</plataforma>
+    <genero>Aventura</genero>
+    <anio>1998</anio>
+    <desarrollador>Nintendo</desarrollador>
+    <editor>Nintendo</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>120.0</valorEstimado>
+    <notas>Cartucho en buen estado</notas>
+  </juego>
+  <juego>
+    <id>2</id>
+    <titulo>Metal Gear Solid</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>Acción</genero>
+    <anio>1998</anio>
+    <desarrollador>Konami</desarrollador>
+    <editor>Konami</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>80.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>3</id>
+    <titulo>Final Fantasy VII</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>RPG</genero>
+    <anio>1997</anio>
+    <desarrollador>Square</desarrollador>
+    <editor>Sony</editor>
+    <edicionEspecial>true</edicionEspecial>
+    <estado>Caja dañada</estado>
+    <valorEstimado>150.0</valorEstimado>
+    <notas>Primera edición</notas>
+  </juego>
+  <juego>
+    <id>4</id>
+    <titulo>Halo Combat Evolved</titulo>
+    <plataforma>Xbox</plataforma>
+    <genero>Shooter</genero>
+    <anio>2001</anio>
+    <desarrollador>Bungie</desarrollador>
+    <editor>Microsoft</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Usado</estado>
+    <valorEstimado>40.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>5</id>
+    <titulo>Super Mario World</titulo>
+    <plataforma>Super Nintendo</plataforma>
+    <genero>Plataformas</genero>
+    <anio>1990</anio>
+    <desarrollador>Nintendo</desarrollador>
+    <editor>Nintendo</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Cartucho suelto</estado>
+    <valorEstimado>60.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>6</id>
+    <titulo>Resident Evil 2</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>Survival Horror</genero>
+    <anio>1998</anio>
+    <desarrollador>Capcom</desarrollador>
+    <editor>Capcom</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>90.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>7</id>
+    <titulo>Dark Souls</titulo>
+    <plataforma>PlayStation 3</plataforma>
+    <genero>RPG</genero>
+    <anio>2011</anio>
+    <desarrollador>FromSoftware</desarrollador>
+    <editor>Namco</editor>
+    <edicionEspecial>true</edicionEspecial>
+    <estado>Steelbook</estado>
+    <valorEstimado>70.0</valorEstimado>
+    <notas>Edición limitada</notas>
+  </juego>
+  <juego>
+    <id>8</id>
+    <titulo>The Witcher 3</titulo>
+    <plataforma>PlayStation 4</plataforma>
+    <genero>RPG</genero>
+    <anio>2015</anio>
+    <desarrollador>CD Projekt</desarrollador>
+    <editor>CD Projekt</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>35.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>9</id>
+    <titulo>Red Dead Redemption 2</titulo>
+    <plataforma>PlayStation 4</plataforma>
+    <genero>Acción</genero>
+    <anio>2018</anio>
+    <desarrollador>Rockstar</desarrollador>
+    <editor>Rockstar</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>45.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>10</id>
+    <titulo>God of War</titulo>
+    <plataforma>PlayStation 4</plataforma>
+    <genero>Acción</genero>
+    <anio>2018</anio>
+    <desarrollador>Santa Monica Studio</desarrollador>
+    <editor>Sony</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>30.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>11</id>
+    <titulo>Elden Ring</titulo>
+    <plataforma>PlayStation 5</plataforma>
+    <genero>RPG</genero>
+    <anio>2022</anio>
+    <desarrollador>FromSoftware</desarrollador>
+    <editor>Bandai Namco</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Nuevo</estado>
+    <valorEstimado>55.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>12</id>
+    <titulo>Gran Turismo 2</titulo>
+    <plataforma>PlayStation</plataforma>
+    <genero>Carreras</genero>
+    <anio>1999</anio>
+    <desarrollador>Polyphony Digital</desarrollador>
+    <editor>Sony</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>25.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>13</id>
+    <titulo>Mass Effect 2</titulo>
+    <plataforma>Xbox 360</plataforma>
+    <genero>RPG</genero>
+    <anio>2010</anio>
+    <desarrollador>BioWare</desarrollador>
+    <editor>EA</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>20.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>14</id>
+    <titulo>Silent Hill 2</titulo>
+    <plataforma>PlayStation 2</plataforma>
+    <genero>Survival Horror</genero>
+    <anio>2001</anio>
+    <desarrollador>Konami</desarrollador>
+    <editor>Konami</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>200.0</valorEstimado>
+    <notas>Muy cotizado</notas>
+  </juego>
+  <juego>
+    <id>18</id>
+    <titulo>Bloodborne</titulo>
+    <plataforma>PlayStation 4</plataforma>
+    <genero>RPG</genero>
+    <anio>2015</anio>
+    <desarrollador>FromSoftware</desarrollador>
+    <editor>Sony</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Completo</estado>
+    <valorEstimado>25.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>21</id>
+    <titulo>Hollow Knight</titulo>
+    <plataforma>Nintendo Switch</plataforma>
+    <genero>Metroidvania</genero>
+    <anio>2017</anio>
+    <desarrollador>Team Cherry</desarrollador>
+    <editor>Team Cherry</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Digital</estado>
+    <valorEstimado>15.0</valorEstimado>
+  </juego>
+  <juego>
+    <id>22</id>
+    <titulo>Cuphead</titulo>
+    <plataforma>Nintendo Switch</plataforma>
+    <genero>Plataformas</genero>
+    <anio>2017</anio>
+    <desarrollador>Studio MDHR</desarrollador>
+    <editor>Studio MDHR</editor>
+    <edicionEspecial>false</edicionEspecial>
+    <estado>Digital</estado>
+    <valorEstimado>20.0</valorEstimado>
+  </juego>
+</juegos>
